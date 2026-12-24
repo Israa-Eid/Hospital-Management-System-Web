@@ -1,0 +1,58 @@
+
+/* Functional merge: Laya-specific widgets only. Existing design is unchanged. */
+#doctors .heading, #departments .heading, #dashboard .heading {display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#doctorForm.fields, #departmentForm.fields {display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;align-items:end}
+#stats.stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+#stats.stats article {background:#edf6f8;border:1px solid #d5e7ed;border-radius:12px;padding:22px}
+#stats.stats strong {display:block;font-size:2rem;color:#125a73}
+#stats.stats span {font-size:.9rem}
+#doctorForm .phone-hint {display:none;color:#667785;font-size:13px;margin-top:6px}
+#doctorForm label:focus-within .phone-hint {display:block}
+#doctorForm input[name="Phone"].input-error {border:2px solid #d32f2f!important;box-shadow:0 0 0 3px rgba(211,47,47,.15)!important}
+#doctorPhoneError[hidden], #doctorEmailError[hidden], #doctorSuccess[hidden], #departmentSuccess[hidden] {display:none!important}
+nav button.active {background:#0e455a}
+#patients .heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#patients .heading h2 {
+    margin: 0;
+}
+
+#appointments .heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#appointments .heading h2 {
+    margin: 0;
+}
+
+#users .heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#users .heading h2 {
+    margin: 0;
+}
+
+#users #userSearch {
+    width: 100%;
+    margin: 10px 0 20px;
+}
+
+#userRows tr[hidden] {
+    display: none !important;
+}
+

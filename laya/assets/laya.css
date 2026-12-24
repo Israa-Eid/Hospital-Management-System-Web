@@ -1,0 +1,76 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#1e3440;font-family:system-ui,Arial,sans-serif}header{background:#143d50;color:#fff;padding:20px max(20px,calc((100% - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:15px}header strong{font-size:1.3rem}header small{display:block;color:#b9d5dd;margin-top:5px}main{max-width:1180px;margin:25px auto;padding:0 18px}.panel{background:white;border:1px solid #e2e9ed;border-radius:14px;padding:24px;margin:20px 0;box-shadow:0 4px 18px #173d4b0a}nav{display:flex;flex-wrap:wrap;gap:10px}button,nav a{border:0;background:#166b82;color:white;padding:11px 16px;border-radius:8px;cursor:pointer;font:inherit;text-decoration:none}button:hover,nav a:hover,.active{background:#0e455a}button.secondary{background:#526775}.danger{background:#b13b47}.heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h2{margin:0 0 15px}label{font-weight:600;display:block;font-size:.9rem}input,select{width:100%;padding:11px;border:1px solid #bccbd4;border-radius:7px;margin-top:7px;background:white;font:inherit}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;align-items:end}.table-wrap{overflow-x:auto;margin:20px 0}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #e3ebef}th{background:#eaf2f6}.actions{display:flex;gap:6px}.actions button{padding:7px 10px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}.stats article{background:#edf6f8;border:1px solid #d5e7ed;border-radius:12px;padding:22px}.stats strong{display:block;font-size:2rem;color:#125a73}.stats span{font-size:.9rem}.hidden{display:none!important}#message:not(:empty){padding:12px 15px;border-radius:8px;margin-bottom:14px}.success{background:#dff3e9}.error{background:#ffe3e3;color:#8b1e2c}#login{max-width:500px;margin:60px auto}@media(max-width:600px){header{padding:16px;align-items:flex-start;flex-direction:column}.panel{padding:15px}nav button,nav a{flex:1;text-align:center}.heading h2{font-size:1.25rem}}
+#doctorForm input[name="Phone"].input-error,
+#doctorForm input[name="Phone"].input-error:focus {
+    border: 2px solid #d32f2f !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.15) !important;
+}
+/* Hide phone hint by default */
+#doctorForm .phone-hint {
+    display: none;
+    color: #667785;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Show hint only when Phone is focused */
+#doctorForm label:focus-within .phone-hint {
+    display: block;
+}
+.form-success {
+    background: #dff5e8;
+    color: #176b45;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.form-success[hidden] {
+    display: none;
+}
+
+#doctorSuccess {
+    background: #dff5e8;
+    color: #176b45;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+#doctorSuccess[hidden] {
+    display: none;
+}
+.field-error {
+    display: block;
+    color: #b42332;
+    font-size: 13px;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.field-error[hidden] {
+    display: none !important;
+}
+
+input.input-error {
+    border: 2px solid #dc3545 !important;
+    background-color: #fff5f5;
+}
+
+.field-error {
+    display: block;
+    color: #b42332;
+    font-size: 13px;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.field-error[hidden] {
+    display: none !important;
+}
+
+.input-error {
+    border: 2px solid #dc3545 !important;
+    background-color: #fff5f5 !important;
+}
